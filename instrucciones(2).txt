@@ -1,0 +1,25 @@
+GIT:
+Inicializa un repositoro de git con un primer commit en la carpeta donde 
+tengas los documentos del proyecto y crea una rama nueva con un par de commits
+
+DOCKER:
+Usa la imagen base httpd:2.4.62-alpine3.21 (Servidor web Apache).
+
+Instala la herramienta curl dentro del contenedor.
+
+Crea un directorio en /usr/local/apache2/ que se llame archivos_config.
+
+Copia un archivo local llamado custom.conf en el directorio /usr/local/apache2/conf/.
+
+Documenta en el Dockerfile que el contenedor va a utilizar el puerto 80.
+
+Mediante el orquestador (o comando de ejecución), crea el contenedor con el nombre servidor_practica.
+
+Mapea el puerto de la máquina anfitriona 8443 al puerto 80 del contenedor.
+
+Ejecuta el contenedor y verifica su correcto funcionamiento visualizándolo en el navegador.
+
+Cuando termines, junta la rama con la original y 
+
+Sube el repositorio a github como público y entrega un documento con el enlace al repositorio en un documento:
+"nombre_apellido_examen.txt"
